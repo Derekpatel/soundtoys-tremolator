@@ -123,3 +123,4 @@ Sharp waveform points create fast amplitude jumps that low frequencies expose as
 Soundtoys and Tremolator are trademarks of Soundtoys, Inc. This page is an independent reference for Windows users and is not affiliated with or endorsed by Soundtoys. Feature names and formats belong to their respective owners.
 
 <!-- m:ea72e7c59d -->
+
